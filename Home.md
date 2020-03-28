@@ -1,0 +1,46 @@
+# TileShop
+
+## Installation Requirements
+TileShop is a Windows-only WPF application targeting .NET Core 3.1.
+
+[.NET Core 3.1 Runtime Download](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+
+Download latest TileShop version
+
+[TileShop Releases](https://github.com/stevemonaco/ImageMagitek/releases)
+
+## Major Features
+
+### Project-based Workflows
+* Add Files to browse/edit like typical graphical editors
+* Define Scattered Arrangers to reference File graphics and permanently store your arrangements
+* Define Palettes to apply to your Scattered Arrangers and view/edit them in real colors
+* Saves to an editable XML project file
+
+### Scattered Arrangers
+* Supports Tiled and Single element layouts
+* Supports Indexed and Direct color types
+* Allows references to multiple Palettes and Files
+
+### Palettes
+* Apply to Scattered Arrangers to view graphics in real colors
+* Save color edits directly to the game
+
+### Color Remapping
+* Quickly remap an image's colors to other colors within the palette
+
+### Supported Graphics
+* NES 1bpp, NES 2bpp
+* SNES 2bpp, 3bpp, 4bpp, 8bpp, Mode 7
+* PSX 4bpp, 8bpp, 16bpp, 24bpp
+* Others: NeoGeo Pocket 2bpp, VirtualBoy 2bpp, Game Gear 4bpp, Genesis 4bpp
+
+## Major Planned Features
+
+* Export / Import arranger support and compatibility with ImageMagitekConsole
+* Undo feature for pixel editor
+* Bit-level support for arrangers
+* Palette support for additional systems (NES and others)
+* Rewrite of User-Defined XML Codecs
+* Allow User-Defined Code-based Codecs
+* Implement Plugin support
