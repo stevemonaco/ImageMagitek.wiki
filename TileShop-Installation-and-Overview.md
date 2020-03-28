@@ -1,7 +1,7 @@
 ## Installation Requirements
 TileShop is a Windows-only WPF application targeting .NET Core 3.1.
 
-[.NET Core 3.1 Runtime Download](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+[.NET Core 3.1 Desktop Runtime Download](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 
 Download latest TileShop version
 
@@ -41,7 +41,7 @@ Download latest TileShop version
 * Bit-level support for arrangers
 * Palette support for additional systems (NES and others)
 * Rewrite of User-Defined XML Codecs
-* Allow User-Defined Code-based Codecs
+* Allow User-Defined .NET Codecs
 * Implement Plugin support
 
 ## Potential Features
