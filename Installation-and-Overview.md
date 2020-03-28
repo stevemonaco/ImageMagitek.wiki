@@ -36,9 +36,14 @@ Download latest TileShop version
 ## Major Planned Features
 
 * Export / Import arranger support and compatibility with ImageMagitekConsole
+* General UI revamp and theming
 * Undo feature for pixel editor
 * Bit-level support for arrangers
 * Palette support for additional systems (NES and others)
 * Rewrite of User-Defined XML Codecs
 * Allow User-Defined Code-based Codecs
 * Implement Plugin support
+
+## Potential Features
+
+* Per-project layout saving
