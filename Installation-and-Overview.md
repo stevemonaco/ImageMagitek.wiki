@@ -1,5 +1,3 @@
-# TileShop
-
 ## Installation Requirements
 TileShop is a Windows-only WPF application targeting .NET Core 3.1.
 
