@@ -1,1 +1,3 @@
-Welcome to the ImageMagitek wiki!
+Welcome to the TileShop Wiki.
+
+Details on ImageMagitek will coming in the future.
