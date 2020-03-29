@@ -7,6 +7,9 @@ Download latest TileShop version
 
 [TileShop Releases](https://github.com/stevemonaco/ImageMagitek/releases)
 
+## Build Requirements
+If you wish to build the project from source code, you must also build and include [Monaco.PathTree](https://github.com/stevemonaco/Monaco.PathTree). There is no NuGet package for this at the moment.
+
 ## Major Features
 
 ### Project-based Workflows
