@@ -1,3 +1,3 @@
 # Workspace
 
-![TileShop Workspace](https://i.imgur.com/o3PAsOu.png)
+![TileShop Workspace](https://i.imgur.com/QOg2778.png)
