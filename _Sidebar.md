@@ -4,4 +4,6 @@
 
 [Hotkeys](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Hotkeys)
 
+[Samples](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Samples)
+
 [Screenshots](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Screenshots)
