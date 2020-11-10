@@ -11,3 +11,6 @@
 
 ### Create a Scattered Arranger from a Selection
 ![Create Scattered Arranger from a Selection](https://raw.githubusercontent.com/stevemonaco/ImageMagitek/master/TileShop.WPF/Assets/DemoImages/ScatteredFromSelection.gif)
+
+### Changing NES Palette Colors
+![Changing NES Palette Colors](https://raw.githubusercontent.com/stevemonaco/ImageMagitek/master/TileShop.WPF/Assets/DemoImages/SaveNesPalette.gif)
