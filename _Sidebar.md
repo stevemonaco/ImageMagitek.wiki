@@ -6,6 +6,10 @@
 
 [Codec Overview](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Codecs)
 
+[Flow Codecs](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-FlowCodecs)
+
+[Pattern Codecs](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-PatternCodecs)
+
 [Project Samples](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Samples)
 
 [Screenshots](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Screenshots)
