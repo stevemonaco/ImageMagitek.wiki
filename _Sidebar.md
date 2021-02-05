@@ -10,6 +10,8 @@
 
 [Pattern Codecs](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-PatternCodecs)
 
+[TileShopCLI](https://github.com/stevemonaco/ImageMagitek/wiki/TileShopCLI)
+
 [Project Samples](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Samples)
 
 [Screenshots](https://github.com/stevemonaco/ImageMagitek/wiki/TileShop-Screenshots)
