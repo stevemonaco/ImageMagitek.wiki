@@ -10,37 +10,37 @@ Documentation shown here is for the x64 Windows exe. If you are using the portab
 
 ## Export
 
-Exports one or more project resources by resource key to the specified ExportDirectory. `-f` will force an overwrite of existing files.
+Exports one or more project resources by resource key to the specified ExportDirectory. `--overwrite` will force an overwrite of existing files.
 
-`TileShopCLI Export [-f] project.xml ExportDirectory ResourceKey1 ResourceKey2 ResourceKey3 ...`
+`TileShopCLI Export [--overwrite] [--log logFileName] project.xml ExportDirectory ResourceKey1 ResourceKey2 ResourceKey3 ...`
 
 ## ExportAll
 
-Exports all project resources to the specified ExportDirectory. `-f` will force an overwrite of existing files.
+Exports all project resources to the specified ExportDirectory. `--overwrite` will force an overwrite of existing files.
 
-`TileShopCLI ExportAll [-f] project.xml ExportDirectory`
+`TileShopCLI ExportAll [--overwrite] [--log logFileName] project.xml ExportDirectory`
 
 ## Import
 
-Imports one or more project resources by relative resource location. This location must match the project resource key. Missing resources are skipped.
+Imports one or more project resources by relative resource location. This location must match the project resource key unless `-r` is present. Missing resource files are skipped unless `-f` is present.
 
-`TileShopCLI Import project.xml ImportDirectory ResourceLocation1 ResourceLocation2 ResourceLocation3`
+`TileShopCLI Import [-fr] [--log logFileName] project.xml ImportDirectory ResourceLocation1 ResourceLocation2 ResourceLocation3`
 
 ## ImportAll
 
-Imports all project resources. Missing resources are skipped.
+Imports all project resources. Missing resource files are skipped unless `-f` is present.
 
-`TileShopCLI ImportAll project.xml ImportDirectory`
+`TileShopCLI ImportAll [-f] [--log logFileName] project.xml ImportDirectory`
 
 ## Print
 
 Prints all project resource keys contained by the given project.
 
-`TileShopCLI Print`
+`TileShopCLI Print [--log logFileName]`
 
 # Resource Keys
 
-Resource keys are fairly flexible in regard to leading and trailing slashes as well as backslash vs forward slash. The preferred syntax is `/Project/Folder/Folder/Resource`, but many can be used as shown in the examples.
+Resource keys are fairly flexible in regard to leading and trailing slashes as well as backslash vs forward slash. The preferred syntax is `/Folder/Folder/Resource`, but many can be used as shown in the examples.
 
 # Caveats
 
@@ -48,12 +48,12 @@ Projects can contain the same arranger element many times. When importing from i
 
 # Examples
 
-`TileShopCLI Print ff2.xml`
+`TileShopCLI Print --log ff2.log "FF2\FF2project.xml"`
 
-`TileShopCLI Export ff2.xml FF2Extract "/FF2/Character Overworld Sprites/Cecil Map" "FF2\Portraits"`
+`TileShopCLI Export "FF2\FF2project.xml" FF2Extract "/Character Overworld Sprites/Cecil Map" "Character Portraits\Portraits"`
 
-`TileShopCLI ExportAll -f ff2.xml FF2Extract`
+`TileShopCLI ExportAll --overwrite "FF2\FF2project.xml" FF2Extract`
 
-`TileShopCLI Import ff2.xml FF2Extract "FF2\Character Overworld Sprites\Cecil Map" "/FF2/Portraits"`
+`TileShopCLI Import -fr "FF2\FF2project.xml" FF2Extract "\Character Overworld Sprites\Cecil Map" "/Character Portraits/Portraits"`
 
-`TileShopCLI ImportAll ff2.xml FF2Extract`
+`TileShopCLI ImportAll -f "FF2\FF2project.xml" FF2Extract`
