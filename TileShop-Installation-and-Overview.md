@@ -1,5 +1,5 @@
 ## Installation Requirements
-TileShop is a Windows-only WPF application targeting .NET 5.
+TileShop is a Windows-only WPF application targeting .NET 5. TileShopCLI is a portable .NET 5 application.
 
 [.NET 5 Desktop Runtime Download](https://dotnet.microsoft.com/download/dotnet/5.0)
 
@@ -10,7 +10,8 @@ Download latest TileShop version
 ## Build Requirements
 TileShop was created using C# and Visual Studio Community with several libraries from the development community that can be obtained via NuGet.
 
-If you wish to build the project from source code, you must also build and include [Monaco.PathTree](https://github.com/stevemonaco/Monaco.PathTree). There is no NuGet package for this at the moment.
+Besides building or publishing within Visual Studio, a build system is available and can be invoked via:
+`./build.ps1 --configuration Release --tileshopversion 1.0 --tileshopcliversion 1.0`
 
 ## Major Features
 
@@ -18,8 +19,8 @@ If you wish to build the project from source code, you must also build and inclu
 * Add Files to browse/edit like typical graphical editors
 * Define Scattered Arrangers to reference File graphics and permanently store your arrangements
 * Define Palettes to apply to your Scattered Arrangers and view/edit graphics in real colors
-* Saves to a hand-editable XML project file
-* TileShopCLI to support external image editors and toolchain import/export operations
+* Saves to hand-editable XML files
+* TileShopCLI supports toolchain import/export operations for improved workflows with external graphics editors
 
 ### Scattered Arrangers
 * Supports Tiled and Single element layouts
@@ -39,11 +40,3 @@ If you wish to build the project from source code, you must also build and inclu
 * SNES 2bpp, 3bpp, 4bpp, 8bpp, Mode 7
 * PSX 4bpp, 8bpp, 16bpp, 24bpp
 * Others: NeoGeo Pocket 2bpp, VirtualBoy 2bpp, Game Gear 4bpp, Genesis 4bpp, GBA 4bpp
-
-## Major Planned Features
-* Bit-level support for arrangers
-* Palette support for additional systems (NES and others)
-* Implement Plugin support
-
-## Potential Features
-* Per-project layout saving
