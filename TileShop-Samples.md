@@ -1,17 +1,22 @@
 [All XML Projects](https://github.com/stevemonaco/ImageMagitek/tree/master/ImageMagitek/_xmlprojectsamples)
 
-# [FF2 US SNES](https://github.com/stevemonaco/ImageMagitek/blob/master/ImageMagitek/_xmlprojectsamples/ff2extended.xml) 
+## [Final Fantasy 2 US (SNES)](https://github.com/stevemonaco/ImageMagitek/raw/master/ImageMagitek/_xmlprojectsamples/FF2.zip) 
 
-Use a non-headered ROM named "ff2.sfc" placed in the same directory as the project file.
+### Contents
 Includes most graphics and in-game palettes for characters.
-Not all monster sprites could be located.
-Note: The monster sprites currently do not have palettes associated with them.
+Boss and some enemy sprites not included. No palettes for enemy sprites.
 
-# [CT PSX](https://github.com/stevemonaco/ImageMagitek/blob/master/ImageMagitek/_xmlprojectsamples/ctbossx.xml)
+### Additional Requirements
+A non-headered ROM named `ff2.sfc` placed in the same directory as the project file `FF2project.xml`.
 
-Requires a TIM from CT PSX named BOSSX. Demonstrates TIM editing capabilities for TIMs with multiple CLUTs.
+## [Chrono Trigger (PSX)](https://github.com/stevemonaco/ImageMagitek/raw/master/ImageMagitek/_xmlprojectsamples/CT%20BOSSX.zip)
 
-# [Crystalis NES](https://github.com/stevemonaco/ImageMagitek/blob/master/ImageMagitek/_xmlprojectsamples/Crystalis.xml)
+### Contents: Demonstrates TIM editing capabilities for a TIM with multiple (6) CLUTs.
 
-Requires a NES ROM named "Crystalis.nes" placed in the same directory as the project file.
-Contains all menu icons with in-game palettes.
+### Additional Requirements: a TIM from CT PSX named `BOSSX.TIM`.
+
+## [Crystalis (NES)](https://github.com/stevemonaco/ImageMagitek/raw/master/ImageMagitek/_xmlprojectsamples/Crystalis.zip)
+
+### Contents: All menu icons with in-game palettes. Hero sprites also included with in-game palette, but are messy because TileShop does not support stacked sprites which Crystalis heavily uses.
+
+### Additional Requirements: a NES ROM named `Crystalis.nes` placed in the same directory as the project file `CrystalisProject.xml`.
