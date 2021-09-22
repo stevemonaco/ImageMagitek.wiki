@@ -9,3 +9,23 @@ Pattern codecs are based on Feidian. The elements are always fixed-size. Pattern
 
 ## Plugin Codecs
 Plugin Codecs are implemented using any .NET language (C# / VB.NET / F#). They are the most general and flexible codec that TileShop has. Both Flow and Pattern codecs are internally implemented using the same system. The [Plugin Samples](https://github.com/stevemonaco/ImageMagitek/tree/master/ImageMagitek.PluginSamples) project shows an implementation. Each plugin must be deployed to a separate folder within the `_plugins` directory. There are expected to be changes to the Plugin Codec interface to help facilitate more flexibility, including the possibility of codecs that support compression.
+
+## Feature Matrix
+
+| Codec Capability                           | Flow     | Pattern  | Plugin   |
+| ------------------------------------------ | -------- | -------- | -------- |
+| Element resizing                           | &#10004; | &#10060; | &#10004; |
+| Interlace rows                             | &#10004; | &#10004; | &#10004; |
+| Reorder rows                               | &#10060; | &#10004; | &#10004; |
+| Reorder pixels within same row             | &#10004; | &#10004; | &#10004; |
+| Reorder pixels across different rows       | &#10060; | &#10004; | &#10004; |
+| Reorder columns                            | &#10060; | &#10004; | &#10004; |
+| Reorder pixels within same column          | &#10060; | &#10004; | &#10004; |
+| Reorder pixels across different columns    | &#10060; | &#10004; | &#10004; |
+| Indexed graphics                           | &#10004; | &#10004; | &#10004; |
+| Reorder indexed pixel color plane priority | &#10004; | &#10004; | &#10004; |
+| Direct graphics                            | &#10060; | &#10060; | &#10004; |
+| Non-contiguous elements                    | &#10060; | &#10060; | &#10004; |
+| View compressed graphics                   | &#10060; | &#10060; | &#10060; |
+| Edit compressed graphics                   | &#10060; | &#10060; | &#10060; |
+| Construction                               | XML      | XML      | C#       |
