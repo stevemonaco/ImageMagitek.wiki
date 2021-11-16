@@ -11,6 +11,7 @@ Download latest TileShop version
 TileShop was created using C# and Visual Studio Community with several libraries from the development community that can be obtained via NuGet.
 
 Besides building or publishing within Visual Studio, a build system is available and can be invoked via:
+
 `./build.ps1 --configuration Release --tileshopversion 1.0 --tileshopcliversion 1.0`
 
 ## Major Features
