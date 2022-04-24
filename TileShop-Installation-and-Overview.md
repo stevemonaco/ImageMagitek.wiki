@@ -1,7 +1,7 @@
 ## Installation Requirements
-TileShop is a Windows-only WPF application targeting .NET 5. TileShopCLI is a portable .NET 5 application.
+TileShop is a Windows-only WPF application targeting .NET 6. TileShopCLI is a portable .NET 6 application.
 
-[.NET 5 Desktop Runtime Download](https://dotnet.microsoft.com/download/dotnet/5.0)
+[.NET 6 Desktop x64 Runtime Download](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
 
 Download latest TileShop version
 
